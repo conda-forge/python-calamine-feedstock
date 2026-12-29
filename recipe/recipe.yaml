@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.0"
+  version: "0.12.0"
 
 package:
   name: python-calamine
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/python-calamine/python_calamine-${{ version }}.tar.gz
-  sha256: 8524e9871f2e27aacc45b6ed08c50c995be3547268d1a29f5e463660dbe11db9
+  sha256: e08e660bfced641be9a49cf8c4e87f5a523b7ef8f0fad11ea7d683d6e8439ea3
 
 build:
-  number: 1
+  number: 0
   script:
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
